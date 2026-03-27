@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+data/
+
+*.pth
+trained_model.pth
